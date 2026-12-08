@@ -1,0 +1,19 @@
+{
+  "name": "bloody-race",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Bloody Race 4.0 \u2014 Redline Reborn, offline arcade-combat racer",
+  "scripts": {
+    "check": "node scripts/check-project.mjs && node tests/feature-smoke.mjs",
+    "apk": "bash build-apk.sh",
+    "sync": "cap sync android",
+    "test": "node tests/feature-smoke.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
