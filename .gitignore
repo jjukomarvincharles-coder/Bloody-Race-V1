@@ -1,0 +1,8 @@
+node_modules/
+android/
+.DS_Store
+*.jks
+*.keystore
+*.apk
+*.aab
+www/.DS_Store
